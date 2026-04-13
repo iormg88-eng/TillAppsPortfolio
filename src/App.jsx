@@ -28,6 +28,25 @@ function App() {
         </div>
       </section>
 
+      {/* Articles */}
+      <section id="articles">
+        <h2>執筆記事</h2>
+        <div className="articles-list">
+          <a href="https://scoop-scoop.jp/recruit/meatland" target="_blank" rel="noopener noreferrer" className="article-card">
+            <span className="article-media">鹿角求人＆ローカルメディア『スコップ』</span>
+            <h3>鹿角の豚肉を世界へ！生産者と消費者をつなぐ食肉加工会社</h3>
+          </a>
+          <a href="https://scoop-scoop.jp/scoop/scoop_aratomai" target="_blank" rel="noopener noreferrer" className="article-card">
+            <span className="article-media">鹿角求人＆ローカルメディア『スコップ』</span>
+            <h3>しそ巻き大根は鹿角の味！あらとまい農場を取材してきました！</h3>
+          </a>
+          <a href="https://sotokoto-online.jp/sotokoto_pen_club/25604" target="_blank" rel="noopener noreferrer" className="article-card">
+            <span className="article-media">ソトコトオンライン</span>
+            <h3>鹿角市に子ども『だけ』のまち、あらわる</h3>
+          </a>
+        </div>
+      </section>
+
       {/* Career */}
       <section id="career">
         <h2>経歴</h2>
